@@ -10,10 +10,21 @@ Download the latest version of DJ GAMING BOX for Android.
 
 Version: v2.6
 
-## Download
+## 🚀 Download Latest Version
 
-Visit the Releases section to download
-the latest APK.
+<p align="center">
+
+### DJ GAMING BOX v2.6
+
+**Official Android Application**
+
+[![Download APK](https://img.shields.io/badge/Download-Latest%20APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/djgamingvip/DJ-GAMING-BOX/releases/latest)
+
+[**⬇️ DOWNLOAD DJ GAMING BOX v2.6**](https://github.com/djgamingvip/DJ-GAMING-BOX/releases/latest/download/DJ-GAMING-BOX-v2.6.apk)
+
+[View All Releases](https://github.com/djgamingvip/DJ-GAMING-BOX/releases)
+
+</p>
 
 ## Features
 
